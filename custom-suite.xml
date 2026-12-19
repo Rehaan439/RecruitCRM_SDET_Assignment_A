@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Selected DemoQA cases" parallel="none">
+  <listeners>
+    <listener class-name="utils.TestListener"/>
+  </listeners>
+  <test name="Selected cases">
+    <classes>
+      <class name="tests.PracticeFormTest">
+        <methods><include name="mandatory"/></methods>
+      </class>
+      <class name="tests.ButtonsTest">
+        <methods><include name="clicks"/></methods>
+      </class>
+    </classes>
+  </test>
+</suite>

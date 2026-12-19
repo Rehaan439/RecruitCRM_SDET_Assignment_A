@@ -31,13 +31,11 @@ public class WebTablesTest extends BaseTest {
     }
 
     @Test(description="DQA-WT-003 Delete only intended employee")
-    public void delete() throws java.io.IOException {
+    public void delete() {
         table.add(data("EMP-BASE"));
         table.add(data("EMP-SECOND"));
         assertEquals(table.rowsFor(data("EMP-SECOND")), List.of(data("EMP-SECOND")));
         assertEquals(table.rowsFor(data("EMP-BASE")), List.of(data("EMP-BASE")));
-        utils.Reporter.current().addScreenCaptureFromBase64String(
-            utils.Screenshot.capture(driver,"DQA-WT-003_before"), "Both employees before deletion");
         table.delete(data("EMP-BASE"));
         assertTrue(table.rowsFor(data("EMP-BASE")).isEmpty(), "Deleted employee still present");
         assertEquals(table.rowsFor(data("EMP-SECOND")), List.of(data("EMP-SECOND")),

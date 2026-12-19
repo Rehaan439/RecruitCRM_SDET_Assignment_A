@@ -50,7 +50,16 @@
       <artifactId>maven-surefire-plugin</artifactId>
       <version>3.5.3</version>
       <configuration>
-        <reportsDirectory>${project.basedir}/${outputRoot}/reports/testng</reportsDirectory>
+        <useFile>false</useFile>
+        <statelessTestsetReporter>
+          <disable>true</disable>
+        </statelessTestsetReporter>
+        <properties>
+          <property>
+            <name>usedefaultlisteners</name>
+            <value>false</value>
+          </property>
+        </properties>
         <systemPropertyVariables>
           <outputRoot>${outputRoot}</outputRoot>
         </systemPropertyVariables>

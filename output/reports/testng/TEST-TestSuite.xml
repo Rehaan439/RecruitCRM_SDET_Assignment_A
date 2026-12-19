@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="126.886" tests="15" errors="0" skipped="0" failures="1">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="6.648" tests="1" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="25"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -16,7 +16,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-25.0.2\bin"/>
-    <property name="sun.java.command" value="C:\Users\rehaa\AppData\Local\Temp\surefire11153854572879211128\surefirebooter-20261219181227429_3.jar C:\Users\rehaa\AppData\Local\Temp\surefire11153854572879211128 2026-12-19T18-12-27_082-jvmRun1 surefire-20261219181227429_1tmp surefire_0-20261219181227429_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\rehaa\AppData\Local\Temp\surefire5829663518135445442\surefirebooter-20261219192401063_3.jar C:\Users\rehaa\AppData\Local\Temp\surefire5829663518135445442 2026-12-19T19-24-00_947-jvmRun1 surefire-20261219192401063_1tmp surefire_0-20261219192401063_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\rehaa\OneDrive\Documents\Workspace\Project\Tabrez\RecruitCRM_SDET_Assignment_A\target\test-classes;C:\Users\rehaa\OneDrive\Documents\Workspace\Project\Tabrez\RecruitCRM_SDET_Assignment_A\target\classes;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-java\4.55.0\selenium-java-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-api\4.55.0\selenium-api-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.55.0\selenium-chrome-driver-4.55.0.jar;C:\Users\rehaa\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.55.0\selenium-chromium-driver-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-json\4.55.0\selenium-json-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.55.0\selenium-manager-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-devtools-latest\4.55.0\selenium-devtools-latest-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v157\4.55.0\selenium-devtools-v157-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v158\4.55.0\selenium-devtools-v158-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v159\4.55.0\selenium-devtools-v159-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.55.0\selenium-edge-driver-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.55.0\selenium-firefox-driver-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.55.0\selenium-ie-driver-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.55.0\selenium-remote-driver-4.55.0.jar;C:\Users\rehaa\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar;C:\Users\rehaa\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\rehaa\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\rehaa\.m2\repository\com\google\errorprone\error_prone_annotations\2.52.0\error_prone_annotations-2.52.0.jar;C:\Users\rehaa\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\rehaa\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar;C:\Users\rehaa\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar;C:\Users\rehaa\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar;C:\Users\rehaa\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar;C:\Users\rehaa\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar;C:\Users\rehaa\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar;C:\Users\rehaa\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar;C:\Users\rehaa\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar;C:\Users\rehaa\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar;C:\Users\rehaa\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar;C:\Users\rehaa\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar;C:\Users\rehaa\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar;C:\Users\rehaa\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-http\4.55.0\selenium-http-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-os\4.55.0\selenium-os-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.55.0\selenium-safari-driver-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\seleniumhq\selenium\selenium-support\4.55.0\selenium-support-4.55.0.jar;C:\Users\rehaa\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\rehaa\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\rehaa\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\rehaa\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\rehaa\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\rehaa\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\rehaa\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\rehaa\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\rehaa\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\rehaa\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\rehaa\.m2\repository\org\apache\logging\log4j\log4j-core\2.25.3\log4j-core-2.25.3.jar;C:\Users\rehaa\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.3\log4j-api-2.25.3.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\rehaa\AppData\Local\Temp\surefire11153854572879211128\surefirebooter-20261219181227429_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\rehaa\AppData\Local\Temp\surefire5829663518135445442\surefirebooter-20261219192401063_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="25.0.2+10-LTS-69"/>
@@ -50,8 +50,9 @@
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
+    <property name="testIds" value="DQA-PF-001"/>
     <property name="native.encoding" value="Cp1252"/>
-    <property name="java.library.path" value="C:\Program Files\Java\jdk-25.0.2\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\rehaa\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\rehaa\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\Java\jdk-25.0.2\bin;C:\Users\rehaa\AppData\Local\Python\pythoncore-3.14-64;C:\Users\rehaa\AppData\Local\Python\pythoncore-3.14-64\Scripts;C:\Program Files\Git\cmd;C:\Program Files\Git\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\rehaa\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\rehaa\AppData\Local\Programs\Python\Python312\;C:\Users\rehaa\AppData\Local\Programs\Python\Launcher\;C:\Users\rehaa\AppData\Local\Python\PythonCore-3.14-64;C:\Users\rehaa\AppData\Local\Python\PythonCore-3.14-64\Scripts;C:\Program Files\Java\jdk-25.0.2\bin;C:\Program Files\Git\cmd;C:\Program Files\Git\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\rehaa\AppData\Local\Microsoft\WindowsApps;C:\Users\rehaa\AppData\Local\Programs\Microsoft VS Code\bin;;C:\Users\rehaa\AppData\Local\Programs\DockerDesktop\resources\bin;C:\Users\rehaa\AppData\Local\PowerToys\DSCModules\;C:\Users\rehaa\AppData\Local\PowerToys\bin\;C:\Users\rehaa\AppData\Local\Microsoft\WinGet\Links;;c:\Users\rehaa\.vscode\extensions\vscjava.vscode-java-debug-0.60.1\bundled\scripts\noConfigScripts;."/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-25.0.2\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\rehaa\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\rehaa\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\Java\jdk-25.0.2\bin;C:\Users\rehaa\AppData\Local\Python\pythoncore-3.14-64;C:\Users\rehaa\AppData\Local\Python\pythoncore-3.14-64\Scripts;C:\Program Files\Git\cmd;C:\Program Files\Git\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\rehaa\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\rehaa\AppData\Local\Programs\Python\Python312\;C:\Users\rehaa\AppData\Local\Programs\Python\Launcher\;C:\Users\rehaa\AppData\Local\Python\PythonCore-3.14-64;C:\Users\rehaa\AppData\Local\Python\PythonCore-3.14-64\Scripts;C:\Program Files\Java\jdk-25.0.2\bin;C:\Program Files\Git\cmd;C:\Program Files\Git\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\rehaa\AppData\Local\Microsoft\WindowsApps;C:\Users\rehaa\AppData\Local\Programs\Microsoft VS Code\bin;;C:\Users\rehaa\AppData\Local\Programs\DockerDesktop\resources\bin;C:\Users\rehaa\AppData\Local\PowerToys\DSCModules\;C:\Users\rehaa\AppData\Local\PowerToys\bin\;C:\Users\rehaa\AppData\Local\Microsoft\WinGet\Links;;C:\Users\rehaa\.m2\wrapper\dists\apache-maven-3.9.11\03d7e36a140982eea48e22c1dcac01d8862b2550b2939e09a0809bbc5182a5bc\bin;c:\Users\rehaa\.vscode\extensions\vscjava.vscode-java-debug-0.60.1\bundled\scripts\noConfigScripts;."/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
     <property name="stderr.encoding" value="Cp1252"/>
     <property name="java.vendor" value="Oracle Corporation"/>
@@ -60,100 +61,7 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="69.0"/>
   </properties>
-  <testcase name="clicks" classname="tests.ButtonsTest" time="5.936">
-    <system-out><![CDATA[INFO Starting chrome headless=false adBlock=true
-INFO DQA-BT-001 Verify all three clicks
-INFO chrome 159.0.8154.59
-INFO Open /buttons
-INFO Double-click the button
-INFO Right-click the button
-INFO Click By.xpath: //button[text()='Click Me']
-INFO Screenshot saved: DQA-BT-001_chrome_PASS
-INFO PASS clicks
-]]></system-out>
-    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
-SLF4J(W): Defaulting to no-operation (NOP) logger implementation
-SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
-]]></system-err>
-  </testcase>
-  <testcase name="city" classname="tests.PracticeFormTest" time="1.824">
-    <system-out><![CDATA[INFO Starting chrome headless=false adBlock=true
-INFO Open /automation-practice-form
-INFO DQA-PF-008 Dependent city
-INFO chrome 159.0.8154.59
-INFO Click By.id: state
-INFO Click By.xpath: //*[@id='state']//*[text()='NCR']
-INFO Click By.id: city
-INFO Click By.xpath: //*[@id='city']//*[text()='Delhi']
-INFO Screenshot saved: DQA-PF-008_chrome_PASS
-INFO PASS city
-]]></system-out>
-  </testcase>
-  <testcase name="complete" classname="tests.PracticeFormTest" time="6.04">
-    <system-out><![CDATA[INFO Starting chrome headless=false adBlock=true
-INFO Open /automation-practice-form
-INFO DQA-PF-002 Complete registration
-INFO chrome 159.0.8154.59
-INFO Fill By.id: firstName
-INFO Fill By.id: lastName
-INFO Click By.xpath: //label[normalize-space()='Male']
-INFO Fill By.id: userNumber
-INFO Fill By.id: userEmail
-INFO Click By.id: dateOfBirthInput
-INFO Click By.cssSelector: .react-datepicker__day--015:not(.react-datepicker__day--outside-month)
-INFO Click By.xpath: //*[@id='subjectsContainer']//*[contains(@id,'option') and text()='Maths']
-INFO Click By.xpath: //*[@id='subjectsContainer']//*[contains(@id,'option') and text()='English']
-INFO Click By.xpath: //label[normalize-space()='Sports']
-INFO Click By.xpath: //label[normalize-space()='Reading']
-INFO Upload qa_sample.png
-INFO Fill By.id: currentAddress
-INFO Click By.id: state
-INFO Click By.xpath: //*[@id='state']//*[text()='NCR']
-INFO Click By.id: city
-INFO Click By.xpath: //*[@id='city']//*[text()='Delhi']
-INFO Click By.id: submit
-INFO Screenshot saved: DQA-PF-002_chrome_PASS
-INFO PASS complete
-]]></system-out>
-  </testcase>
-  <testcase name="email" classname="tests.PracticeFormTest" time="1.761">
-    <system-out><![CDATA[INFO Starting chrome headless=false adBlock=true
-INFO Open /automation-practice-form
-INFO DQA-PF-004 Malformed email
-INFO chrome 159.0.8154.59
-INFO Fill By.id: firstName
-INFO Fill By.id: lastName
-INFO Click By.xpath: //label[normalize-space()='Male']
-INFO Fill By.id: userNumber
-INFO Fill By.id: userEmail
-INFO Click By.id: submit
-INFO Screenshot saved: DQA-PF-004_chrome_PASS
-INFO PASS email
-]]></system-out>
-  </testcase>
-  <testcase name="empty" classname="tests.PracticeFormTest" time="0.645">
-    <system-out><![CDATA[INFO Starting chrome headless=false adBlock=true
-INFO Open /automation-practice-form
-INFO DQA-PF-003 Empty required fields
-INFO chrome 159.0.8154.59
-INFO Click By.id: submit
-INFO Screenshot saved: DQA-PF-003_chrome_PASS
-INFO PASS empty
-]]></system-out>
-  </testcase>
-  <testcase name="hobbies" classname="tests.PracticeFormTest" time="1.175">
-    <system-out><![CDATA[INFO Starting chrome headless=false adBlock=true
-INFO Open /automation-practice-form
-INFO DQA-PF-007 Independent hobby checkboxes
-INFO chrome 159.0.8154.59
-INFO Click By.xpath: //label[normalize-space()='Sports']
-INFO Click By.xpath: //label[normalize-space()='Reading']
-INFO Click By.xpath: //label[normalize-space()='Sports']
-INFO Screenshot saved: DQA-PF-007_chrome_PASS
-INFO PASS hobbies
-]]></system-out>
-  </testcase>
-  <testcase name="mandatory" classname="tests.PracticeFormTest" time="1.814">
+  <testcase name="mandatory" classname="tests.PracticeFormTest" time="0.988">
     <system-out><![CDATA[INFO Starting chrome headless=false adBlock=true
 INFO Open /automation-practice-form
 INFO DQA-PF-001 Mandatory registration
@@ -166,219 +74,9 @@ INFO Click By.id: submit
 INFO Screenshot saved: DQA-PF-001_chrome_PASS
 INFO PASS mandatory
 ]]></system-out>
-  </testcase>
-  <testcase name="mobile" classname="tests.PracticeFormTest" time="1.598">
-    <system-out><![CDATA[INFO Starting chrome headless=false adBlock=true
-INFO Open /automation-practice-form
-INFO DQA-PF-005 Nine digit mobile
-INFO chrome 159.0.8154.59
-INFO Fill By.id: firstName
-INFO Fill By.id: lastName
-INFO Click By.xpath: //label[normalize-space()='Male']
-INFO Fill By.id: userNumber
-INFO Fill By.id: userNumber
-INFO Click By.id: submit
-INFO Screenshot saved: DQA-PF-005_chrome_PASS
-INFO PASS mobile
-]]></system-out>
-  </testcase>
-  <testcase name="subjects" classname="tests.PracticeFormTest" time="3.232">
-    <system-out><![CDATA[INFO Starting chrome headless=false adBlock=true
-INFO Open /automation-practice-form
-INFO DQA-PF-006 Remove one subject
-INFO chrome 159.0.8154.59
-INFO Fill By.id: firstName
-INFO Fill By.id: lastName
-INFO Click By.xpath: //label[normalize-space()='Male']
-INFO Fill By.id: userNumber
-INFO Click By.xpath: //*[@id='subjectsContainer']//*[contains(@id,'option') and text()='Maths']
-INFO Click By.xpath: //*[@id='subjectsContainer']//*[contains(@id,'option') and text()='English']
-INFO Click By.xpath: //*[@id='subjectsContainer']//div[text()='Maths' ]/following-sibling::div
-INFO Click By.id: submit
-INFO Screenshot saved: DQA-PF-006_chrome_PASS
-INFO PASS subjects
-]]></system-out>
-  </testcase>
-  <testcase name="upload" classname="tests.PracticeFormTest" time="1.65">
-    <system-out><![CDATA[INFO Starting chrome headless=false adBlock=true
-INFO Open /automation-practice-form
-INFO DQA-PF-009 Upload PNG
-INFO chrome 159.0.8154.59
-INFO Fill By.id: firstName
-INFO Fill By.id: lastName
-INFO Click By.xpath: //label[normalize-space()='Male']
-INFO Fill By.id: userNumber
-INFO Upload qa_sample.png
-INFO Click By.id: submit
-INFO Screenshot saved: DQA-PF-009_chrome_PASS
-INFO PASS upload
-]]></system-out>
-  </testcase>
-  <testcase name="cars" classname="tests.SelectMenuTest" time="3.595">
-    <system-out><![CDATA[INFO Starting chrome headless=false adBlock=true
-INFO DQA-SM-001 Standard multi-select
-INFO chrome 159.0.8154.59
-INFO Open /select-menu
-INFO Select both configured cars
-INFO Deselect the first car
-INFO Screenshot saved: DQA-SM-001_chrome_PASS
-INFO PASS cars
-]]></system-out>
-  </testcase>
-  <testcase name="download" classname="tests.UploadDownloadTest" time="3.579">
-    <system-out><![CDATA[INFO Starting chrome headless=false adBlock=true
-INFO DQA-UD-002 Download and decode JPEG
-INFO chrome 159.0.8154.59
-INFO Open /upload-download
-INFO Click By.id: downloadButton
-INFO Decode sampleFile.jpeg (4096 bytes)
-INFO Screenshot saved: DQA-UD-002_chrome_PASS
-INFO PASS download
-]]></system-out>
-  </testcase>
-  <testcase name="add" classname="tests.WebTablesTest" time="2.978">
-    <system-out><![CDATA[INFO Starting chrome headless=false adBlock=true
-INFO Open /webtables
-INFO DQA-WT-001 Add employee
-INFO chrome 159.0.8154.59
-INFO Click By.id: addNewRecordButton
-INFO Fill By.id: firstName
-INFO Fill By.id: lastName
-INFO Fill By.id: age
-INFO Fill By.id: userEmail
-INFO Fill By.id: salary
-INFO Fill By.id: department
-INFO Click By.id: submit
-INFO Screenshot saved: DQA-WT-001_chrome_PASS
-INFO PASS add
-]]></system-out>
-  </testcase>
-  <testcase name="delete" classname="tests.WebTablesTest" time="6.983">
-    <failure message="Deleting Mira must preserve Ravi and all his original fields: lists don&apos;t have the same size expected [1] but found [0]" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Deleting Mira must preserve Ravi and all his original fields: lists don't have the same size expected [1] but found [0]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1590)
-	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
-	at org.testng.Assert.assertEquals(Assert.java:132)
-	at org.testng.Assert.assertEquals(Assert.java:1431)
-	at org.testng.Assert.assertEquals(Assert.java:1395)
-	at org.testng.Assert.assertEquals(Assert.java:1642)
-	at tests.WebTablesTest.delete(WebTablesTest.java:43)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
-	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
-	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
-	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
-	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
-	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
-	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
-]]></failure>
-    <system-out><![CDATA[INFO Starting chrome headless=false adBlock=true
-INFO Open /webtables
-INFO DQA-WT-003 Delete only intended employee
-INFO chrome 159.0.8154.59
-INFO Click By.id: addNewRecordButton
-INFO Fill By.id: firstName
-INFO Fill By.id: lastName
-INFO Fill By.id: age
-INFO Fill By.id: userEmail
-INFO Fill By.id: salary
-INFO Fill By.id: department
-INFO Click By.id: submit
-INFO Click By.id: addNewRecordButton
-INFO Fill By.id: firstName
-INFO Fill By.id: lastName
-INFO Fill By.id: age
-INFO Fill By.id: userEmail
-INFO Fill By.id: salary
-INFO Fill By.id: department
-INFO Click By.id: submit
-INFO Click By.xpath: //*[normalize-space(text())='mira.qa@example.com']/..//*[starts-with(@id,'delete-record-')]
-ERROR delete
-java.lang.AssertionError: Deleting Mira must preserve Ravi and all his original fields: lists don't have the same size expected [1] but found [0]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1590)
-	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
-	at org.testng.Assert.assertEquals(Assert.java:132)
-	at org.testng.Assert.assertEquals(Assert.java:1431)
-	at org.testng.Assert.assertEquals(Assert.java:1395)
-	at org.testng.Assert.assertEquals(Assert.java:1642)
-	at tests.WebTablesTest.delete(WebTablesTest.java:43)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
-	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
-	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
-	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
-	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
-	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
-	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
-INFO Screenshot saved: DQA-WT-003_chrome_FAIL
-]]></system-out>
-  </testcase>
-  <testcase name="edit" classname="tests.WebTablesTest" time="5.158">
-    <system-out><![CDATA[INFO Starting chrome headless=false adBlock=true
-INFO Open /webtables
-INFO DQA-WT-002 Edit employee
-INFO chrome 159.0.8154.59
-INFO Click By.id: addNewRecordButton
-INFO Fill By.id: firstName
-INFO Fill By.id: lastName
-INFO Fill By.id: age
-INFO Fill By.id: userEmail
-INFO Fill By.id: salary
-INFO Fill By.id: department
-INFO Click By.id: submit
-INFO Fill By.id: searchBox
-INFO Click By.xpath: //*[normalize-space(text())='mira.qa@example.com']/..//*[starts-with(@id,'edit-record-')]
-INFO Fill By.id: age
-INFO Fill By.id: salary
-INFO Fill By.id: department
-INFO Click By.id: submit
-INFO Screenshot saved: DQA-WT-002_chrome_PASS
-INFO PASS edit
-]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
   </testcase>
 </testsuite>

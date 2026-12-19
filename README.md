@@ -4,22 +4,71 @@
 
 ## Run
 
-Use JDK 17 or later with JAVA_HOME set, an installed browser and access to DemoQA. The wrapper fetches Maven 3.9.11 and dependencies. Selenium Manager resolves the driver on first use.
+Use JDK 17 or later with `JAVA_HOME` set, Maven on `PATH`, an installed browser and access to DemoQA. Confirm Maven is available with `mvn -version`. Selenium Manager resolves the browser driver on first use.
 
-From PowerShell in the project root, run `.\mvnw.cmd clean test`. With Maven installed, use `mvn clean test`. On macOS or Linux use `sh mvnw clean test`.
+Run these commands from the project root.
 
-| Run | PowerShell |
+| Run | Command |
 |---|---|
-| Chrome without a visible window | `.\mvnw.cmd clean test -Dheadless=true` |
-| Edge | `.\mvnw.cmd clean test -Dbrowser=edge` |
-| Firefox | `.\mvnw.cmd clean test -Dbrowser=firefox` |
-| Smoke checks | `.\mvnw.cmd test -Dgroups=smoke` |
-| Invalid inputs | `.\mvnw.cmd test -Dgroups=negative` |
-| Disable ad blocking | `.\mvnw.cmd test -DadBlock=false` |
+| All 15 tests | `mvn test` |
+| Clean `target/` and run all 15 tests | `mvn clean test` |
+| Headless Chrome | `mvn clean test -Dheadless=true` |
+| Edge | `mvn clean test -Dbrowser=edge` |
+| Firefox | `mvn clean test -Dbrowser=firefox` |
+| Smoke tests | `mvn test -Dgroups=smoke` |
+| Negative tests | `mvn test -Dgroups=negative` |
+| Disable ad blocking | `mvn test -DadBlock=false` |
+
+The defaults are Chrome, a visible browser window (`headless=false`) and ad blocking enabled (`adBlock=true`). Maven `-D` options override these settings for the current run. In PowerShell, quote the whole `-D` argument if needed, as in `mvn test "-Dgroups=smoke"`.
+
+If Maven is unavailable, use the optional wrapper with the same goals and options. On Windows run `.\mvnw.cmd clean test`. On macOS or Linux run `sh mvnw clean test`. The wrapper downloads Maven 3.9.11 on first use.
 
 The suite is defined in [testng.xml](testng.xml). Each invocation runs one browser sequentially in fresh sessions. Use a separate invocation for each browser. Browser priority is Maven system property, optional TestNG XML browser parameter, then [configuration](src/test/resources/config.properties). Timeouts are in seconds. Use [test data](src/test/resources/input/testdata.properties) for the workbook values. Employee fields follow the table column order. Use yyyy-MM-dd dates and exact DemoQA option labels. Place upload fixtures in [input/images](src/test/resources/input/images) and set picture to the filename. Maven copies inputs onto the test classpath.
 
 Chrome and Edge use host resolver rules. Firefox uses tracking protection and a proxy auto-configuration rule for the same ad domains. Blocking is best effort and cannot cover every third-party or same-origin ad. No extension installation or page element removal is required.
+
+## Run selected test cases
+
+Pass one DQA ID or a comma-separated list directly to Maven.
+
+```powershell
+mvn test "-DtestIds=DQA-PF-001"
+mvn test "-DtestIds=DQA-PF-001,DQA-BT-001"
+```
+
+The IDs are matched to the TestNG descriptions. If you also select a suite or group, every requested ID must be available in that selection. Maven fails if an ID is missing or the list contains a blank entry.
+
+Use a TestNG group from the coverage table below. Separate group names with commas to run cases from either group. Browser and headless options can be combined with group selection.
+
+```powershell
+mvn test "-Dgroups=practiceform,buttons"
+mvn test "-Dgroups=webtables" "-Dbrowser=edge" "-Dheadless=true"
+```
+
+To run individual cases, use the included [custom suite](custom-suite.xml). It runs `DQA-PF-001` and `DQA-BT-001`. To change the selection, use the Java method names in the `include` elements. The listener records the selected results in Extent Reports and captures screenshots.
+
+```xml
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Selected DemoQA cases" parallel="none">
+  <listeners>
+    <listener class-name="utils.TestListener"/>
+  </listeners>
+  <test name="Selected cases">
+    <classes>
+      <class name="tests.PracticeFormTest">
+        <methods><include name="mandatory"/></methods>
+      </class>
+      <class name="tests.ButtonsTest">
+        <methods><include name="clicks"/></methods>
+      </class>
+    </classes>
+  </test>
+</suite>
+```
+
+```powershell
+mvn test "-Dsuite=custom-suite.xml"
+```
 
 ## Coverage
 
@@ -35,7 +84,7 @@ DemoQA splits the assignment's form controls across screens. Web Tables provides
 
 ## Evidence
 
-Open `output/reports/ExtentReport.html` after execution. Pass and failure screenshots are embedded before teardown and saved by test ID, browser, status and timestamp in `output/screenshots`. Log4j2 writes `a separate timestamped file per run in `execution logs/``. Maven results are under `output/reports/testng`. Each test uses an isolated directory under `output/downloads/`. Successful downloads are removed after validation. Git ignores both `output/` and `execution logs/`. Maven clean leaves them intact. Archive reports before another run replaces them. If the browser cannot start, only the exception is available. Screenshot errors are logged separately. Use synthetic data because screenshots capture page contents.
+Open `output/reports/ExtentReport.html` after execution. TestNG's default reports and Surefire's routine XML and text files are disabled. Maven still prints the test summary to the terminal. Screenshots are captured before teardown and appear beside the pass or failure entry in the test timeline. The original images are saved by test ID, browser, status and timestamp in `output/screenshots/`. Log4j2 writes a separate timestamped file per run in `execution logs/`. Each test uses an isolated directory under `output/downloads/`. Successful downloads are removed after validation. Git ignores both `output/` and `execution logs/`. Archive reports before another run replaces them. If the browser cannot start, only the exception is available. Screenshot errors are logged separately. Use synthetic data because screenshots capture page contents.
 
 ## Maintenance
 
