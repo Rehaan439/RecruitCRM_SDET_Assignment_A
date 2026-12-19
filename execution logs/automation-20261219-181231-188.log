@@ -1,0 +1,232 @@
+2026-12-19 18:12:31,257 INFO Starting chrome headless=false adBlock=true
+2026-12-19 18:12:35,062 INFO DQA-BT-001 Verify all three clicks
+2026-12-19 18:12:35,063 INFO chrome 159.0.8154.59
+2026-12-19 18:12:35,081 INFO Open /buttons
+2026-12-19 18:12:37,911 INFO Double-click the button
+2026-12-19 18:12:39,307 INFO Right-click the button
+2026-12-19 18:12:40,268 INFO Click By.xpath: //button[text()='Click Me']
+2026-12-19 18:12:40,942 INFO Screenshot saved: DQA-BT-001_chrome_PASS
+2026-12-19 18:12:40,944 INFO PASS clicks
+2026-12-19 18:12:42,146 INFO Starting chrome headless=false adBlock=true
+2026-12-19 18:12:44,236 INFO Open /automation-practice-form
+2026-12-19 18:12:46,792 INFO DQA-PF-008 Dependent city
+2026-12-19 18:12:46,792 INFO chrome 159.0.8154.59
+2026-12-19 18:12:46,870 INFO Click By.id: state
+2026-12-19 18:12:47,296 INFO Click By.xpath: //*[@id='state']//*[text()='NCR']
+2026-12-19 18:12:47,800 INFO Click By.id: city
+2026-12-19 18:12:48,049 INFO Click By.xpath: //*[@id='city']//*[text()='Delhi']
+2026-12-19 18:12:48,605 INFO Screenshot saved: DQA-PF-008_chrome_PASS
+2026-12-19 18:12:48,606 INFO PASS city
+2026-12-19 18:12:50,074 INFO Starting chrome headless=false adBlock=true
+2026-12-19 18:12:52,108 INFO Open /automation-practice-form
+2026-12-19 18:12:54,556 INFO DQA-PF-002 Complete registration
+2026-12-19 18:12:54,557 INFO chrome 159.0.8154.59
+2026-12-19 18:12:54,559 INFO Fill By.id: firstName
+2026-12-19 18:12:54,834 INFO Fill By.id: lastName
+2026-12-19 18:12:55,116 INFO Click By.xpath: //label[normalize-space()='Male']
+2026-12-19 18:12:55,352 INFO Fill By.id: userNumber
+2026-12-19 18:12:55,691 INFO Fill By.id: userEmail
+2026-12-19 18:12:55,935 INFO Click By.id: dateOfBirthInput
+2026-12-19 18:12:57,021 INFO Click By.cssSelector: .react-datepicker__day--015:not(.react-datepicker__day--outside-month)
+2026-12-19 18:12:57,476 INFO Click By.xpath: //*[@id='subjectsContainer']//*[contains(@id,'option') and text()='Maths']
+2026-12-19 18:12:57,825 INFO Click By.xpath: //*[@id='subjectsContainer']//*[contains(@id,'option') and text()='English']
+2026-12-19 18:12:58,006 INFO Click By.xpath: //label[normalize-space()='Sports']
+2026-12-19 18:12:58,206 INFO Click By.xpath: //label[normalize-space()='Reading']
+2026-12-19 18:12:58,444 INFO Upload qa_sample.png
+2026-12-19 18:12:58,521 INFO Fill By.id: currentAddress
+2026-12-19 18:12:58,752 INFO Click By.id: state
+2026-12-19 18:12:58,988 INFO Click By.xpath: //*[@id='state']//*[text()='NCR']
+2026-12-19 18:12:59,191 INFO Click By.id: city
+2026-12-19 18:12:59,389 INFO Click By.xpath: //*[@id='city']//*[text()='Delhi']
+2026-12-19 18:12:59,592 INFO Click By.id: submit
+2026-12-19 18:13:00,586 INFO Screenshot saved: DQA-PF-002_chrome_PASS
+2026-12-19 18:13:00,591 INFO PASS complete
+2026-12-19 18:13:01,433 INFO Starting chrome headless=false adBlock=true
+2026-12-19 18:13:03,412 INFO Open /automation-practice-form
+2026-12-19 18:13:05,903 INFO DQA-PF-004 Malformed email
+2026-12-19 18:13:05,904 INFO chrome 159.0.8154.59
+2026-12-19 18:13:05,907 INFO Fill By.id: firstName
+2026-12-19 18:13:06,138 INFO Fill By.id: lastName
+2026-12-19 18:13:06,338 INFO Click By.xpath: //label[normalize-space()='Male']
+2026-12-19 18:13:06,612 INFO Fill By.id: userNumber
+2026-12-19 18:13:06,956 INFO Fill By.id: userEmail
+2026-12-19 18:13:07,139 INFO Click By.id: submit
+2026-12-19 18:13:07,665 INFO Screenshot saved: DQA-PF-004_chrome_PASS
+2026-12-19 18:13:07,666 INFO PASS email
+2026-12-19 18:13:08,767 INFO Starting chrome headless=false adBlock=true
+2026-12-19 18:13:11,011 INFO Open /automation-practice-form
+2026-12-19 18:13:13,454 INFO DQA-PF-003 Empty required fields
+2026-12-19 18:13:13,454 INFO chrome 159.0.8154.59
+2026-12-19 18:13:13,456 INFO Click By.id: submit
+2026-12-19 18:13:14,095 INFO Screenshot saved: DQA-PF-003_chrome_PASS
+2026-12-19 18:13:14,097 INFO PASS empty
+2026-12-19 18:13:15,033 INFO Starting chrome headless=false adBlock=true
+2026-12-19 18:13:16,825 INFO Open /automation-practice-form
+2026-12-19 18:13:19,263 INFO DQA-PF-007 Independent hobby checkboxes
+2026-12-19 18:13:19,264 INFO chrome 159.0.8154.59
+2026-12-19 18:13:19,265 INFO Click By.xpath: //label[normalize-space()='Sports']
+2026-12-19 18:13:19,710 INFO Click By.xpath: //label[normalize-space()='Reading']
+2026-12-19 18:13:20,043 INFO Click By.xpath: //label[normalize-space()='Sports']
+2026-12-19 18:13:20,434 INFO Screenshot saved: DQA-PF-007_chrome_PASS
+2026-12-19 18:13:20,435 INFO PASS hobbies
+2026-12-19 18:13:21,378 INFO Starting chrome headless=false adBlock=true
+2026-12-19 18:13:23,165 INFO Open /automation-practice-form
+2026-12-19 18:13:25,582 INFO DQA-PF-001 Mandatory registration
+2026-12-19 18:13:25,582 INFO chrome 159.0.8154.59
+2026-12-19 18:13:25,583 INFO Fill By.id: firstName
+2026-12-19 18:13:25,801 INFO Fill By.id: lastName
+2026-12-19 18:13:26,128 INFO Click By.xpath: //label[normalize-space()='Male']
+2026-12-19 18:13:26,437 INFO Fill By.id: userNumber
+2026-12-19 18:13:26,637 INFO Click By.id: submit
+2026-12-19 18:13:27,379 INFO Screenshot saved: DQA-PF-001_chrome_PASS
+2026-12-19 18:13:27,380 INFO PASS mandatory
+2026-12-19 18:13:28,313 INFO Starting chrome headless=false adBlock=true
+2026-12-19 18:13:30,079 INFO Open /automation-practice-form
+2026-12-19 18:13:32,231 INFO DQA-PF-005 Nine digit mobile
+2026-12-19 18:13:32,232 INFO chrome 159.0.8154.59
+2026-12-19 18:13:32,234 INFO Fill By.id: firstName
+2026-12-19 18:13:32,442 INFO Fill By.id: lastName
+2026-12-19 18:13:32,718 INFO Click By.xpath: //label[normalize-space()='Male']
+2026-12-19 18:13:32,952 INFO Fill By.id: userNumber
+2026-12-19 18:13:33,247 INFO Fill By.id: userNumber
+2026-12-19 18:13:33,385 INFO Click By.id: submit
+2026-12-19 18:13:33,820 INFO Screenshot saved: DQA-PF-005_chrome_PASS
+2026-12-19 18:13:33,821 INFO PASS mobile
+2026-12-19 18:13:35,032 INFO Starting chrome headless=false adBlock=true
+2026-12-19 18:13:36,728 INFO Open /automation-practice-form
+2026-12-19 18:13:38,755 INFO DQA-PF-006 Remove one subject
+2026-12-19 18:13:38,755 INFO chrome 159.0.8154.59
+2026-12-19 18:13:38,757 INFO Fill By.id: firstName
+2026-12-19 18:13:39,619 INFO Fill By.id: lastName
+2026-12-19 18:13:39,820 INFO Click By.xpath: //label[normalize-space()='Male']
+2026-12-19 18:13:40,067 INFO Fill By.id: userNumber
+2026-12-19 18:13:40,548 INFO Click By.xpath: //*[@id='subjectsContainer']//*[contains(@id,'option') and text()='Maths']
+2026-12-19 18:13:40,942 INFO Click By.xpath: //*[@id='subjectsContainer']//*[contains(@id,'option') and text()='English']
+2026-12-19 18:13:41,206 INFO Click By.xpath: //*[@id='subjectsContainer']//div[text()='Maths' ]/following-sibling::div
+2026-12-19 18:13:41,436 INFO Click By.id: submit
+2026-12-19 18:13:41,986 INFO Screenshot saved: DQA-PF-006_chrome_PASS
+2026-12-19 18:13:41,987 INFO PASS subjects
+2026-12-19 18:13:43,085 INFO Starting chrome headless=false adBlock=true
+2026-12-19 18:13:45,064 INFO Open /automation-practice-form
+2026-12-19 18:13:47,297 INFO DQA-PF-009 Upload PNG
+2026-12-19 18:13:47,297 INFO chrome 159.0.8154.59
+2026-12-19 18:13:47,298 INFO Fill By.id: firstName
+2026-12-19 18:13:47,507 INFO Fill By.id: lastName
+2026-12-19 18:13:47,785 INFO Click By.xpath: //label[normalize-space()='Male']
+2026-12-19 18:13:48,004 INFO Fill By.id: userNumber
+2026-12-19 18:13:48,309 INFO Upload qa_sample.png
+2026-12-19 18:13:48,384 INFO Click By.id: submit
+2026-12-19 18:13:48,945 INFO Screenshot saved: DQA-PF-009_chrome_PASS
+2026-12-19 18:13:48,945 INFO PASS upload
+2026-12-19 18:13:50,104 INFO Starting chrome headless=false adBlock=true
+2026-12-19 18:13:51,798 INFO DQA-SM-001 Standard multi-select
+2026-12-19 18:13:51,798 INFO chrome 159.0.8154.59
+2026-12-19 18:13:51,805 INFO Open /select-menu
+2026-12-19 18:13:54,241 INFO Select both configured cars
+2026-12-19 18:13:55,087 INFO Deselect the first car
+2026-12-19 18:13:55,389 INFO Screenshot saved: DQA-SM-001_chrome_PASS
+2026-12-19 18:13:55,390 INFO PASS cars
+2026-12-19 18:13:56,232 INFO Starting chrome headless=false adBlock=true
+2026-12-19 18:13:57,879 INFO DQA-UD-002 Download and decode JPEG
+2026-12-19 18:13:57,880 INFO chrome 159.0.8154.59
+2026-12-19 18:13:57,889 INFO Open /upload-download
+2026-12-19 18:13:59,921 INFO Click By.id: downloadButton
+2026-12-19 18:14:00,750 INFO Decode sampleFile.jpeg (4096 bytes)
+2026-12-19 18:14:01,456 INFO Screenshot saved: DQA-UD-002_chrome_PASS
+2026-12-19 18:14:01,457 INFO PASS download
+2026-12-19 18:14:02,300 INFO Starting chrome headless=false adBlock=true
+2026-12-19 18:14:04,370 INFO Open /webtables
+2026-12-19 18:14:06,383 INFO DQA-WT-001 Add employee
+2026-12-19 18:14:06,383 INFO chrome 159.0.8154.59
+2026-12-19 18:14:06,385 INFO Click By.id: addNewRecordButton
+2026-12-19 18:14:06,730 INFO Fill By.id: firstName
+2026-12-19 18:14:07,132 INFO Fill By.id: lastName
+2026-12-19 18:14:07,311 INFO Fill By.id: age
+2026-12-19 18:14:07,486 INFO Fill By.id: userEmail
+2026-12-19 18:14:07,692 INFO Fill By.id: salary
+2026-12-19 18:14:07,882 INFO Fill By.id: department
+2026-12-19 18:14:08,060 INFO Click By.id: submit
+2026-12-19 18:14:09,359 INFO Screenshot saved: DQA-WT-001_chrome_PASS
+2026-12-19 18:14:09,359 INFO PASS add
+2026-12-19 18:14:10,354 INFO Starting chrome headless=false adBlock=true
+2026-12-19 18:14:12,083 INFO Open /webtables
+2026-12-19 18:14:14,422 INFO DQA-WT-003 Delete only intended employee
+2026-12-19 18:14:14,422 INFO chrome 159.0.8154.59
+2026-12-19 18:14:14,423 INFO Click By.id: addNewRecordButton
+2026-12-19 18:14:14,796 INFO Fill By.id: firstName
+2026-12-19 18:14:15,055 INFO Fill By.id: lastName
+2026-12-19 18:14:15,399 INFO Fill By.id: age
+2026-12-19 18:14:15,576 INFO Fill By.id: userEmail
+2026-12-19 18:14:15,801 INFO Fill By.id: salary
+2026-12-19 18:14:15,983 INFO Fill By.id: department
+2026-12-19 18:14:16,280 INFO Click By.id: submit
+2026-12-19 18:14:17,062 INFO Click By.id: addNewRecordButton
+2026-12-19 18:14:17,263 INFO Fill By.id: firstName
+2026-12-19 18:14:17,488 INFO Fill By.id: lastName
+2026-12-19 18:14:17,695 INFO Fill By.id: age
+2026-12-19 18:14:17,878 INFO Fill By.id: userEmail
+2026-12-19 18:14:18,145 INFO Fill By.id: salary
+2026-12-19 18:14:18,345 INFO Fill By.id: department
+2026-12-19 18:14:18,574 INFO Click By.id: submit
+2026-12-19 18:14:20,381 INFO Click By.xpath: //*[normalize-space(text())='mira.qa@example.com']/..//*[starts-with(@id,'delete-record-')]
+2026-12-19 18:14:21,095 ERROR delete
+java.lang.AssertionError: Deleting Mira must preserve Ravi and all his original fields: lists don't have the same size expected [1] but found [0]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:1431)
+	at org.testng.Assert.assertEquals(Assert.java:1395)
+	at org.testng.Assert.assertEquals(Assert.java:1642)
+	at tests.WebTablesTest.delete(WebTablesTest.java:43)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-12-19 18:14:21,353 INFO Screenshot saved: DQA-WT-003_chrome_FAIL
+2026-12-19 18:14:23,079 INFO Starting chrome headless=false adBlock=true
+2026-12-19 18:14:25,206 INFO Open /webtables
+2026-12-19 18:14:27,527 INFO DQA-WT-002 Edit employee
+2026-12-19 18:14:27,528 INFO chrome 159.0.8154.59
+2026-12-19 18:14:27,529 INFO Click By.id: addNewRecordButton
+2026-12-19 18:14:27,953 INFO Fill By.id: firstName
+2026-12-19 18:14:28,235 INFO Fill By.id: lastName
+2026-12-19 18:14:28,586 INFO Fill By.id: age
+2026-12-19 18:14:28,771 INFO Fill By.id: userEmail
+2026-12-19 18:14:29,036 INFO Fill By.id: salary
+2026-12-19 18:14:29,258 INFO Fill By.id: department
+2026-12-19 18:14:29,474 INFO Click By.id: submit
+2026-12-19 18:14:30,338 INFO Fill By.id: searchBox
+2026-12-19 18:14:30,622 INFO Click By.xpath: //*[normalize-space(text())='mira.qa@example.com']/..//*[starts-with(@id,'edit-record-')]
+2026-12-19 18:14:30,812 INFO Fill By.id: age
+2026-12-19 18:14:31,035 INFO Fill By.id: salary
+2026-12-19 18:14:31,243 INFO Fill By.id: department
+2026-12-19 18:14:31,499 INFO Click By.id: submit
+2026-12-19 18:14:32,678 INFO Screenshot saved: DQA-WT-002_chrome_PASS
+2026-12-19 18:14:32,679 INFO PASS edit

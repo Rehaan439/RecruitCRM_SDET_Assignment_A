@@ -1,0 +1,6 @@
+2026-12-19 17:28:50,657 INFO Starting firefox headless=true adBlock=true
+2026-12-19 17:30:12,507 INFO DQA-BT-001 Verify all three clicks
+2026-12-19 17:30:12,517 INFO firefox 162.0.1
+2026-12-19 17:30:12,543 INFO Open /buttons
+2026-12-19 17:30:25,475 INFO Click By.xpath: //button[text()='Click Me']
+2026-12-19 17:30:25,748 INFO PASS clicks

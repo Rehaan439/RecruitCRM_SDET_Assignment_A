@@ -1,0 +1,75 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Users/rehaa/.m2/wrapper/dists/apache-maven-3.9.11/03d7e36a140982eea48e22c1dcac01d8862b2550b2939e09a0809bbc5182a5bc/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.recruitcrm:demoqa >------------------------
+[INFO] Building demoqa 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ demoqa ---
+[INFO] skip non existing resourceDirectory C:\Users\rehaa\OneDrive\Documents\Workspace\Project\Tabrez\RecruitCRM_SDET_Assignment_A\target\edgeCheck\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ demoqa ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ demoqa ---
+[INFO] Copying 4 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ demoqa ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 18 source files with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.3:test (default-test) @ demoqa ---
+[INFO] Using auto detected provider org.apache.maven.surefire.testng.TestNGProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestSuite
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+INFO Starting edge headless=true adBlock=true
+INFO DQA-BT-001 Verify all three clicks
+INFO MicrosoftEdge 159.0.4402.55
+INFO Open /buttons
+INFO Click By.xpath: //button[text()='Click Me']
+INFO PASS clicks
+INFO Starting edge headless=true adBlock=true
+INFO Open /automation-practice-form
+INFO DQA-PF-001 Mandatory registration
+INFO MicrosoftEdge 159.0.4402.55
+INFO Fill By.id: firstName
+INFO Fill By.id: lastName
+INFO Click By.xpath: //label[normalize-space()='Male']
+INFO Fill By.id: userNumber
+INFO Click By.id: submit
+INFO PASS mandatory
+INFO Starting edge headless=true adBlock=true
+INFO Open /webtables
+INFO DQA-WT-001 Add employee
+INFO MicrosoftEdge 159.0.4402.55
+INFO Click By.id: addNewRecordButton
+INFO Fill By.id: firstName
+INFO Fill By.id: lastName
+INFO Fill By.id: age
+INFO Fill By.id: userEmail
+INFO Fill By.id: salary
+INFO Fill By.id: department
+INFO Click By.id: submit
+INFO PASS add
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 66.67 s -- in TestSuite
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:19 min
+[INFO] Finished at: 2026-12-19T17:29:03+05:30
+[INFO] ------------------------------------------------------------------------

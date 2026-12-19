@@ -1,0 +1,9 @@
+<Configuration>
+  <Appenders>
+    <Console name="console"><PatternLayout pattern="%p %m%n"/></Console>
+    <File name="log" fileName="execution logs/automation-${date:yyyyMMdd-HHmmss-SSS}.log">
+      <PatternLayout pattern="%d %p %m%n"/>
+    </File>
+  </Appenders>
+  <Loggers><Root level="info"><AppenderRef ref="console"/><AppenderRef ref="log"/></Root></Loggers>
+</Configuration>

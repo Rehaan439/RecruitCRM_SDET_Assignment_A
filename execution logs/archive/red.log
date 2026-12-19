@@ -1,0 +1,94 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Users/rehaa/.m2/wrapper/dists/apache-maven-3.9.11/03d7e36a140982eea48e22c1dcac01d8862b2550b2939e09a0809bbc5182a5bc/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.recruitcrm:demoqa >------------------------
+[INFO] Building demoqa 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ demoqa ---
+[INFO] skip non existing resourceDirectory C:\Users\rehaa\OneDrive\Documents\Workspace\Project\Tabrez\RecruitCRM_SDET_Assignment_A\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ demoqa ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ demoqa ---
+[INFO] Copying 4 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ demoqa ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 12 source files with javac [debug release 17] to target\test-classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/ButtonsTest.java:[4,13] package pages does not exist
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/PracticeFormTest.java:[4,13] package pages does not exist
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/PracticeFormTest.java:[12,13] cannot find symbol
+  symbol:   class PracticeFormPage
+  location: class tests.PracticeFormTest
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/SelectMenuTest.java:[4,13] package pages does not exist
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/UploadDownloadTest.java:[4,13] package pages does not exist
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/WebTablesTest.java:[4,13] package pages does not exist
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/WebTablesTest.java:[12,13] cannot find symbol
+  symbol:   class WebTablesPage
+  location: class tests.WebTablesTest
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/ButtonsTest.java:[14,27] cannot find symbol
+  symbol:   class ButtonsPage
+  location: class tests.ButtonsTest
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/PracticeFormTest.java:[16,20] cannot find symbol
+  symbol:   class PracticeFormPage
+  location: class tests.PracticeFormTest
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/SelectMenuTest.java:[14,24] cannot find symbol
+  symbol:   class SelectMenuPage
+  location: class tests.SelectMenuTest
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/UploadDownloadTest.java:[14,24] cannot find symbol
+  symbol:   class UploadDownloadPage
+  location: class tests.UploadDownloadTest
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/WebTablesTest.java:[16,21] cannot find symbol
+  symbol:   class WebTablesPage
+  location: class tests.WebTablesTest
+[INFO] 12 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.160 s
+[INFO] Finished at: 2026-12-19T17:22:36+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.14.0:testCompile (default-testCompile) on project demoqa: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/ButtonsTest.java:[4,13] package pages does not exist
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/PracticeFormTest.java:[4,13] package pages does not exist
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/PracticeFormTest.java:[12,13] cannot find symbol
+[ERROR]   symbol:   class PracticeFormPage
+[ERROR]   location: class tests.PracticeFormTest
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/SelectMenuTest.java:[4,13] package pages does not exist
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/UploadDownloadTest.java:[4,13] package pages does not exist
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/WebTablesTest.java:[4,13] package pages does not exist
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/WebTablesTest.java:[12,13] cannot find symbol
+[ERROR]   symbol:   class WebTablesPage
+[ERROR]   location: class tests.WebTablesTest
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/ButtonsTest.java:[14,27] cannot find symbol
+[ERROR]   symbol:   class ButtonsPage
+[ERROR]   location: class tests.ButtonsTest
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/PracticeFormTest.java:[16,20] cannot find symbol
+[ERROR]   symbol:   class PracticeFormPage
+[ERROR]   location: class tests.PracticeFormTest
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/SelectMenuTest.java:[14,24] cannot find symbol
+[ERROR]   symbol:   class SelectMenuPage
+[ERROR]   location: class tests.SelectMenuTest
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/UploadDownloadTest.java:[14,24] cannot find symbol
+[ERROR]   symbol:   class UploadDownloadPage
+[ERROR]   location: class tests.UploadDownloadTest
+[ERROR] /C:/Users/rehaa/OneDrive/Documents/Workspace/Project/Tabrez/RecruitCRM_SDET_Assignment_A/src/test/java/tests/WebTablesTest.java:[16,21] cannot find symbol
+[ERROR]   symbol:   class WebTablesPage
+[ERROR]   location: class tests.WebTablesTest
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

@@ -1,0 +1,375 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Users/rehaa/.m2/wrapper/dists/apache-maven-3.9.11/03d7e36a140982eea48e22c1dcac01d8862b2550b2939e09a0809bbc5182a5bc/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.recruitcrm:demoqa >------------------------
+[INFO] Building demoqa 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ demoqa ---
+[INFO] skip non existing resourceDirectory C:\Users\rehaa\OneDrive\Documents\Workspace\Project\Tabrez\RecruitCRM_SDET_Assignment_A\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ demoqa ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ demoqa ---
+[INFO] Copying 4 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ demoqa ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 18 source files with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.3:test (default-test) @ demoqa ---
+[INFO] Using auto detected provider org.apache.maven.surefire.testng.TestNGProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestSuite
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+INFO Starting chrome headless=true adBlock=true
+Dec 19, 2026 5:23:57 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 19, 2026 5:23:57 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+INFO DQA-BT-001 Verify all three clicks
+INFO chrome 159.0.8154.59
+INFO Open /buttons
+INFO Click By.xpath: //button[text()='Click Me']
+INFO PASS clicks
+INFO Starting chrome headless=true adBlock=true
+Dec 19, 2026 5:24:05 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 19, 2026 5:24:05 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+INFO Open /automation-practice-form
+INFO DQA-PF-008 Dependent city
+INFO chrome 159.0.8154.59
+INFO Click By.id: state
+INFO Click By.xpath: //*[@id='state']//*[text()='NCR']
+INFO Click By.id: city
+INFO Click By.xpath: //*[@id='city']//*[text()='Delhi']
+INFO PASS city
+INFO Starting chrome headless=true adBlock=true
+Dec 19, 2026 5:24:12 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+INFO Open /automation-practice-form
+Dec 19, 2026 5:24:12 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+INFO DQA-PF-002 Complete registration
+INFO chrome 159.0.8154.59
+INFO Fill By.id: firstName
+INFO Fill By.id: lastName
+INFO Click By.xpath: //label[normalize-space()='Male']
+INFO Fill By.id: userNumber
+INFO Fill By.id: userEmail
+INFO Click By.id: dateOfBirthInput
+INFO Click By.className: react-datepicker__day--015
+INFO Click By.xpath: //*[@id='subjectsContainer']//*[contains(@id,'option') and text()='Maths']
+INFO Click By.xpath: //*[@id='subjectsContainer']//*[contains(@id,'option') and text()='English']
+INFO Click By.cssSelector: label[for='hobbies-checkbox-1']
+INFO Click By.cssSelector: label[for='hobbies-checkbox-2']
+INFO Fill By.id: currentAddress
+INFO Click By.id: state
+INFO Click By.xpath: //*[@id='state']//*[text()='NCR']
+INFO Click By.id: city
+INFO Click By.xpath: //*[@id='city']//*[text()='Delhi']
+INFO Click By.id: submit
+INFO PASS complete
+INFO Starting chrome headless=true adBlock=true
+Dec 19, 2026 5:24:25 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 19, 2026 5:24:25 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+INFO Open /automation-practice-form
+INFO DQA-PF-004 Malformed email
+INFO chrome 159.0.8154.59
+INFO Fill By.id: firstName
+INFO Fill By.id: lastName
+INFO Click By.xpath: //label[normalize-space()='Male']
+INFO Fill By.id: userNumber
+INFO Fill By.id: userEmail
+INFO Click By.id: submit
+INFO PASS email
+INFO Starting chrome headless=true adBlock=true
+Dec 19, 2026 5:24:34 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 19, 2026 5:24:34 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+INFO Open /automation-practice-form
+INFO DQA-PF-003 Empty required fields
+INFO chrome 159.0.8154.59
+INFO Click By.id: submit
+INFO PASS empty
+INFO Starting chrome headless=true adBlock=true
+Dec 19, 2026 5:24:40 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 19, 2026 5:24:40 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+INFO Open /automation-practice-form
+INFO DQA-PF-007 Independent hobby checkboxes
+INFO chrome 159.0.8154.59
+INFO Click By.cssSelector: label[for='hobbies-checkbox-1']
+INFO Click By.cssSelector: label[for='hobbies-checkbox-2']
+INFO Click By.cssSelector: label[for='hobbies-checkbox-1']
+INFO PASS hobbies
+INFO Starting chrome headless=true adBlock=true
+Dec 19, 2026 5:24:47 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+INFO Open /automation-practice-form
+Dec 19, 2026 5:24:47 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+INFO DQA-PF-001 Mandatory registration
+INFO chrome 159.0.8154.59
+INFO Fill By.id: firstName
+INFO Fill By.id: lastName
+INFO Click By.xpath: //label[normalize-space()='Male']
+INFO Fill By.id: userNumber
+INFO Click By.id: submit
+INFO PASS mandatory
+INFO Starting chrome headless=true adBlock=true
+Dec 19, 2026 5:24:55 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 19, 2026 5:24:55 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+INFO Open /automation-practice-form
+INFO DQA-PF-005 Nine digit mobile
+INFO chrome 159.0.8154.59
+INFO Fill By.id: firstName
+INFO Fill By.id: lastName
+INFO Click By.xpath: //label[normalize-space()='Male']
+INFO Fill By.id: userNumber
+INFO Fill By.id: userNumber
+INFO Click By.id: submit
+INFO PASS mobile
+INFO Starting chrome headless=true adBlock=true
+Dec 19, 2026 5:25:02 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+INFO Open /automation-practice-form
+Dec 19, 2026 5:25:02 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+INFO DQA-PF-006 Remove one subject
+INFO chrome 159.0.8154.59
+INFO Fill By.id: firstName
+INFO Fill By.id: lastName
+INFO Click By.xpath: //label[normalize-space()='Male']
+INFO Fill By.id: userNumber
+INFO Click By.xpath: //*[@id='subjectsContainer']//*[contains(@id,'option') and text()='Maths']
+INFO Click By.xpath: //*[@id='subjectsContainer']//*[contains(@id,'option') and text()='English']
+INFO Click By.xpath: //*[@id='subjectsContainer']//div[text()='Maths']/following-sibling::div
+INFO Click By.id: submit
+INFO PASS subjects
+INFO Starting chrome headless=true adBlock=true
+Dec 19, 2026 5:25:11 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 19, 2026 5:25:11 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+INFO Open /automation-practice-form
+INFO DQA-PF-009 Upload PNG
+INFO chrome 159.0.8154.59
+INFO Fill By.id: firstName
+INFO Fill By.id: lastName
+INFO Click By.xpath: //label[normalize-space()='Male']
+INFO Fill By.id: userNumber
+INFO Click By.id: submit
+INFO PASS upload
+INFO Starting chrome headless=true adBlock=true
+Dec 19, 2026 5:25:19 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 19, 2026 5:25:19 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+INFO DQA-SM-001 Standard multi-select
+INFO chrome 159.0.8154.59
+INFO Open /select-menu
+INFO PASS cars
+INFO Starting chrome headless=true adBlock=true
+Dec 19, 2026 5:25:27 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+INFO DQA-UD-002 Download and decode JPEG
+Dec 19, 2026 5:25:27 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+INFO chrome 159.0.8154.59
+INFO Open /upload-download
+INFO Click By.id: downloadButton
+INFO PASS download
+INFO Starting chrome headless=true adBlock=true
+Dec 19, 2026 5:25:34 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 19, 2026 5:25:34 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+INFO Open /webtables
+INFO Click By.id: addNewRecordButton
+INFO Fill By.id: firstName
+INFO Fill By.id: lastName
+INFO Fill By.id: age
+INFO Fill By.id: userEmail
+INFO Fill By.id: salary
+INFO Fill By.id: department
+INFO Click By.id: submit
+INFO DQA-WT-001 Add employee
+INFO chrome 159.0.8154.59
+INFO PASS add
+INFO Starting chrome headless=true adBlock=true
+Dec 19, 2026 5:25:46 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+INFO Open /webtables
+Dec 19, 2026 5:25:46 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+INFO Click By.id: addNewRecordButton
+INFO Fill By.id: firstName
+INFO Fill By.id: lastName
+INFO Fill By.id: age
+INFO Fill By.id: userEmail
+INFO Fill By.id: salary
+INFO Fill By.id: department
+INFO Click By.id: submit
+INFO DQA-WT-003 Delete only intended employee
+INFO chrome 159.0.8154.59
+INFO Click By.id: addNewRecordButton
+INFO Fill By.id: firstName
+INFO Fill By.id: lastName
+INFO Fill By.id: age
+INFO Fill By.id: userEmail
+INFO Fill By.id: salary
+INFO Fill By.id: department
+INFO Click By.id: submit
+INFO Fill By.id: searchBox
+INFO Click By.xpath: //*[normalize-space(text())='mira.qa@example.com']/..//*[starts-with(@id,'delete-record-')]
+INFO Fill By.id: searchBox
+ERROR delete
+java.lang.AssertionError: lists don't have the same size expected [1] but found [0]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:1431)
+	at org.testng.Assert.assertEquals(Assert.java:1395)
+	at org.testng.Assert.assertEquals(Assert.java:1642)
+	at org.testng.Assert.assertEquals(Assert.java:1618)
+	at tests.WebTablesTest.delete(WebTablesTest.java:37)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+INFO Starting chrome headless=true adBlock=true
+Dec 19, 2026 5:26:05 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+INFO Open /webtables
+Dec 19, 2026 5:26:05 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.59. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+INFO Click By.id: addNewRecordButton
+INFO Fill By.id: firstName
+INFO Fill By.id: lastName
+INFO Fill By.id: age
+INFO Fill By.id: userEmail
+INFO Fill By.id: salary
+INFO Fill By.id: department
+INFO Click By.id: submit
+INFO DQA-WT-002 Edit employee
+INFO chrome 159.0.8154.59
+INFO Fill By.id: searchBox
+INFO Click By.xpath: //*[normalize-space(text())='mira.qa@example.com']/..//*[starts-with(@id,'edit-record-')]
+INFO Fill By.id: age
+INFO Fill By.id: salary
+INFO Fill By.id: department
+INFO Click By.id: submit
+INFO PASS edit
+[ERROR] Tests run: 15, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 158.7 s <<< FAILURE! -- in TestSuite
+[ERROR] tests.WebTablesTest.delete -- Time elapsed: 6.502 s <<< FAILURE!
+java.lang.AssertionError: lists don't have the same size expected [1] but found [0]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:1431)
+	at org.testng.Assert.assertEquals(Assert.java:1395)
+	at org.testng.Assert.assertEquals(Assert.java:1642)
+	at org.testng.Assert.assertEquals(Assert.java:1618)
+	at tests.WebTablesTest.delete(WebTablesTest.java:37)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   WebTablesTest.delete:37 lists don't have the same size expected [1] but found [0]
+[INFO] 
+[ERROR] Tests run: 15, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  02:58 min
+[INFO] Finished at: 2026-12-19T17:26:19+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.3:test (default-test) on project demoqa: There are test failures.
+[ERROR] 
+[ERROR] See C:\Users\rehaa\OneDrive\Documents\Workspace\Project\Tabrez\RecruitCRM_SDET_Assignment_A\target\surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

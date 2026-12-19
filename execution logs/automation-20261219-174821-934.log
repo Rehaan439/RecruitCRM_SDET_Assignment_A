@@ -1,0 +1,9 @@
+2026-12-19 17:48:22,146 INFO Starting chrome headless=true adBlock=true
+2026-12-19 17:48:28,783 INFO DQA-BT-001 Verify all three clicks
+2026-12-19 17:48:28,784 INFO chrome 159.0.8154.59
+2026-12-19 17:48:28,830 INFO Open /buttons
+2026-12-19 17:48:31,254 INFO Double-click the button
+2026-12-19 17:48:32,783 INFO Right-click the button
+2026-12-19 17:48:33,966 INFO Click By.xpath: //button[text()='Click Me']
+2026-12-19 17:48:34,683 INFO Screenshot saved: DQA-BT-001_chrome_PASS
+2026-12-19 17:48:34,683 INFO PASS clicks

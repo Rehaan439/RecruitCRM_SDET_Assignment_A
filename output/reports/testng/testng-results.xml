@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="15" passed="14" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-19T18:12:30 IST" name="Recruit CRM Assignment A" finished-at="2026-12-19T18:14:34 IST" duration-ms="123712">
+    <groups>
+      <group name="negative">
+        <method signature="PracticeFormTest.email()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="email" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.empty()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="empty" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.mobile()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="mobile" class="tests.PracticeFormTest"/>
+      </group> <!-- negative -->
+      <group name="buttons">
+        <method signature="ButtonsTest.clicks()[pri:0, instance:tests.ButtonsTest@1184ab05]" name="clicks" class="tests.ButtonsTest"/>
+      </group> <!-- buttons -->
+      <group name="uploadDownload">
+        <method signature="PracticeFormTest.upload()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="upload" class="tests.PracticeFormTest"/>
+        <method signature="UploadDownloadTest.download()[pri:0, instance:tests.UploadDownloadTest@3c419631]" name="download" class="tests.UploadDownloadTest"/>
+      </group> <!-- uploadDownload -->
+      <group name="regression">
+        <method signature="ButtonsTest.clicks()[pri:0, instance:tests.ButtonsTest@1184ab05]" name="clicks" class="tests.ButtonsTest"/>
+        <method signature="PracticeFormTest.city()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="city" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.complete()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="complete" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.email()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="email" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.empty()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="empty" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.hobbies()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="hobbies" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.mandatory()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="mandatory" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.mobile()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="mobile" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.subjects()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="subjects" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.upload()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="upload" class="tests.PracticeFormTest"/>
+        <method signature="SelectMenuTest.cars()[pri:0, instance:tests.SelectMenuTest@4a22f9e2]" name="cars" class="tests.SelectMenuTest"/>
+        <method signature="UploadDownloadTest.download()[pri:0, instance:tests.UploadDownloadTest@3c419631]" name="download" class="tests.UploadDownloadTest"/>
+        <method signature="WebTablesTest.add()[pri:0, instance:tests.WebTablesTest@418e7838]" name="add" class="tests.WebTablesTest"/>
+        <method signature="WebTablesTest.delete()[pri:0, instance:tests.WebTablesTest@418e7838]" name="delete" class="tests.WebTablesTest"/>
+        <method signature="WebTablesTest.edit()[pri:0, instance:tests.WebTablesTest@418e7838]" name="edit" class="tests.WebTablesTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="ButtonsTest.clicks()[pri:0, instance:tests.ButtonsTest@1184ab05]" name="clicks" class="tests.ButtonsTest"/>
+        <method signature="PracticeFormTest.mandatory()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="mandatory" class="tests.PracticeFormTest"/>
+        <method signature="WebTablesTest.add()[pri:0, instance:tests.WebTablesTest@418e7838]" name="add" class="tests.WebTablesTest"/>
+      </group> <!-- smoke -->
+      <group name="webtables">
+        <method signature="WebTablesTest.add()[pri:0, instance:tests.WebTablesTest@418e7838]" name="add" class="tests.WebTablesTest"/>
+        <method signature="WebTablesTest.delete()[pri:0, instance:tests.WebTablesTest@418e7838]" name="delete" class="tests.WebTablesTest"/>
+        <method signature="WebTablesTest.edit()[pri:0, instance:tests.WebTablesTest@418e7838]" name="edit" class="tests.WebTablesTest"/>
+      </group> <!-- webtables -->
+      <group name="selectmenu">
+        <method signature="SelectMenuTest.cars()[pri:0, instance:tests.SelectMenuTest@4a22f9e2]" name="cars" class="tests.SelectMenuTest"/>
+      </group> <!-- selectmenu -->
+      <group name="practiceform">
+        <method signature="PracticeFormTest.city()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="city" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.complete()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="complete" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.email()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="email" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.empty()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="empty" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.hobbies()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="hobbies" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.mandatory()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="mandatory" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.mobile()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="mobile" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.subjects()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="subjects" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.upload()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="upload" class="tests.PracticeFormTest"/>
+      </group> <!-- practiceform -->
+    </groups>
+    <test started-at="2026-12-19T18:12:30 IST" name="DemoQA" finished-at="2026-12-19T18:14:34 IST" duration-ms="123712">
+      <class name="tests.WebTablesTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.WebTablesTest@418e7838]" started-at="2026-12-19T18:14:02 IST" name="setup" finished-at="2026-12-19T18:14:04 IST" duration-ms="2068" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="open()[pri:0, instance:tests.WebTablesTest@418e7838]" started-at="2026-12-19T18:14:04 IST" name="open" finished-at="2026-12-19T18:14:06 IST" duration-ms="2017" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="add()[pri:0, instance:tests.WebTablesTest@418e7838]" started-at="2026-12-19T18:14:06 IST" name="add" description="DQA-WT-001 Add employee" finished-at="2026-12-19T18:14:09 IST" duration-ms="2804" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- add -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.WebTablesTest@418e7838]" started-at="2026-12-19T18:14:09 IST" name="close" finished-at="2026-12-19T18:14:10 IST" duration-ms="989" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.WebTablesTest@418e7838]" started-at="2026-12-19T18:14:10 IST" name="setup" finished-at="2026-12-19T18:14:12 IST" duration-ms="1731" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="open()[pri:0, instance:tests.WebTablesTest@418e7838]" started-at="2026-12-19T18:14:12 IST" name="open" finished-at="2026-12-19T18:14:14 IST" duration-ms="2339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="delete()[pri:0, instance:tests.WebTablesTest@418e7838]" started-at="2026-12-19T18:14:14 IST" name="delete" description="DQA-WT-003 Delete only intended employee" finished-at="2026-12-19T18:14:21 IST" duration-ms="6660" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Deleting Mira must preserve Ravi and all his original fields: lists don't have the same size expected [1] but found [0]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Deleting Mira must preserve Ravi and all his original fields: lists don't have the same size expected [1] but found [0]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:1431)
+at org.testng.Assert.assertEquals(Assert.java:1395)
+at org.testng.Assert.assertEquals(Assert.java:1642)
+at tests.WebTablesTest.delete(WebTablesTest.java:43)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- delete -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.WebTablesTest@418e7838]" started-at="2026-12-19T18:14:21 IST" name="close" finished-at="2026-12-19T18:14:23 IST" duration-ms="1711" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.WebTablesTest@418e7838]" started-at="2026-12-19T18:14:23 IST" name="setup" finished-at="2026-12-19T18:14:25 IST" duration-ms="2129" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="open()[pri:0, instance:tests.WebTablesTest@418e7838]" started-at="2026-12-19T18:14:25 IST" name="open" finished-at="2026-12-19T18:14:27 IST" duration-ms="2320" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="edit()[pri:0, instance:tests.WebTablesTest@418e7838]" started-at="2026-12-19T18:14:27 IST" name="edit" description="DQA-WT-002 Edit employee" finished-at="2026-12-19T18:14:32 IST" duration-ms="4980" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- edit -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.WebTablesTest@418e7838]" started-at="2026-12-19T18:14:32 IST" name="close" finished-at="2026-12-19T18:14:34 IST" duration-ms="1336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- tests.WebTablesTest -->
+      <class name="tests.PracticeFormTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:12:42 IST" name="setup" finished-at="2026-12-19T18:12:44 IST" duration-ms="2085" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="open()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:12:44 IST" name="open" finished-at="2026-12-19T18:12:46 IST" duration-ms="2563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="city()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:12:46 IST" name="city" description="DQA-PF-008 Dependent city" finished-at="2026-12-19T18:12:48 IST" duration-ms="1630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- city -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:12:48 IST" name="close" finished-at="2026-12-19T18:12:50 IST" duration-ms="1463" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:12:50 IST" name="setup" finished-at="2026-12-19T18:12:52 IST" duration-ms="2033" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="open()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:12:52 IST" name="open" finished-at="2026-12-19T18:12:54 IST" duration-ms="2448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="complete()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:12:54 IST" name="complete" description="DQA-PF-002 Complete registration" finished-at="2026-12-19T18:13:00 IST" duration-ms="5888" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- complete -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:00 IST" name="close" finished-at="2026-12-19T18:13:01 IST" duration-ms="832" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:01 IST" name="setup" finished-at="2026-12-19T18:13:03 IST" duration-ms="1983" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="open()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:03 IST" name="open" finished-at="2026-12-19T18:13:05 IST" duration-ms="2488" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="email()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:05 IST" name="email" description="DQA-PF-004 Malformed email" finished-at="2026-12-19T18:13:07 IST" duration-ms="1538" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- email -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:07 IST" name="close" finished-at="2026-12-19T18:13:08 IST" duration-ms="1095" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:08 IST" name="setup" finished-at="2026-12-19T18:13:11 IST" duration-ms="2244" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="open()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:11 IST" name="open" finished-at="2026-12-19T18:13:13 IST" duration-ms="2442" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="empty()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:13 IST" name="empty" description="DQA-PF-003 Empty required fields" finished-at="2026-12-19T18:13:13 IST" duration-ms="475" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- empty -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:14 IST" name="close" finished-at="2026-12-19T18:13:15 IST" duration-ms="931" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:15 IST" name="setup" finished-at="2026-12-19T18:13:16 IST" duration-ms="1792" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="open()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:16 IST" name="open" finished-at="2026-12-19T18:13:19 IST" duration-ms="2438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="hobbies()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:19 IST" name="hobbies" description="DQA-PF-007 Independent hobby checkboxes" finished-at="2026-12-19T18:13:20 IST" duration-ms="973" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- hobbies -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:20 IST" name="close" finished-at="2026-12-19T18:13:21 IST" duration-ms="936" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:21 IST" name="setup" finished-at="2026-12-19T18:13:23 IST" duration-ms="1791" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="open()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:23 IST" name="open" finished-at="2026-12-19T18:13:25 IST" duration-ms="2416" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="mandatory()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:25 IST" name="mandatory" description="DQA-PF-001 Mandatory registration" finished-at="2026-12-19T18:13:27 IST" duration-ms="1570" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mandatory -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:27 IST" name="close" finished-at="2026-12-19T18:13:28 IST" duration-ms="926" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:28 IST" name="setup" finished-at="2026-12-19T18:13:30 IST" duration-ms="1767" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="open()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:30 IST" name="open" finished-at="2026-12-19T18:13:32 IST" duration-ms="2152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="mobile()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:32 IST" name="mobile" description="DQA-PF-005 Nine digit mobile" finished-at="2026-12-19T18:13:33 IST" duration-ms="1401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mobile -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:33 IST" name="close" finished-at="2026-12-19T18:13:35 IST" duration-ms="1208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:35 IST" name="setup" finished-at="2026-12-19T18:13:36 IST" duration-ms="1696" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="open()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:36 IST" name="open" finished-at="2026-12-19T18:13:38 IST" duration-ms="2026" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="subjects()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:38 IST" name="subjects" description="DQA-PF-006 Remove one subject" finished-at="2026-12-19T18:13:41 IST" duration-ms="2992" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- subjects -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:41 IST" name="close" finished-at="2026-12-19T18:13:43 IST" duration-ms="1090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:43 IST" name="setup" finished-at="2026-12-19T18:13:45 IST" duration-ms="1979" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="open()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:45 IST" name="open" finished-at="2026-12-19T18:13:47 IST" duration-ms="2233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="upload()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:47 IST" name="upload" description="DQA-PF-009 Upload PNG" finished-at="2026-12-19T18:13:48 IST" duration-ms="1404" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- upload -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.PracticeFormTest@6af93788]" started-at="2026-12-19T18:13:48 IST" name="close" finished-at="2026-12-19T18:13:50 IST" duration-ms="1150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- tests.PracticeFormTest -->
+      <class name="tests.SelectMenuTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.SelectMenuTest@4a22f9e2]" started-at="2026-12-19T18:13:50 IST" name="setup" finished-at="2026-12-19T18:13:51 IST" duration-ms="1697" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="cars()[pri:0, instance:tests.SelectMenuTest@4a22f9e2]" started-at="2026-12-19T18:13:51 IST" name="cars" description="DQA-SM-001 Standard multi-select" finished-at="2026-12-19T18:13:55 IST" duration-ms="3469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cars -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.SelectMenuTest@4a22f9e2]" started-at="2026-12-19T18:13:55 IST" name="close" finished-at="2026-12-19T18:13:56 IST" duration-ms="837" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- tests.SelectMenuTest -->
+      <class name="tests.ButtonsTest">
+        <test-method is-config="true" signature="initialize()[pri:0, instance:tests.ButtonsTest@1184ab05]" started-at="2026-12-19T18:12:29 IST" name="initialize" finished-at="2026-12-19T18:12:30 IST" duration-ms="684" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialize -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.ButtonsTest@1184ab05]" started-at="2026-12-19T18:12:30 IST" name="setup" finished-at="2026-12-19T18:12:35 IST" duration-ms="4634" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="clicks()[pri:0, instance:tests.ButtonsTest@1184ab05]" started-at="2026-12-19T18:12:35 IST" name="clicks" description="DQA-BT-001 Verify all three clicks" finished-at="2026-12-19T18:12:40 IST" duration-ms="5586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clicks -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.ButtonsTest@1184ab05]" started-at="2026-12-19T18:12:40 IST" name="close" finished-at="2026-12-19T18:12:42 IST" duration-ms="1186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:tests.ButtonsTest@1184ab05]" started-at="2026-12-19T18:14:34 IST" name="finish" finished-at="2026-12-19T18:14:35 IST" duration-ms="907" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+      </class> <!-- tests.ButtonsTest -->
+      <class name="tests.UploadDownloadTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.UploadDownloadTest@3c419631]" started-at="2026-12-19T18:13:56 IST" name="setup" finished-at="2026-12-19T18:13:57 IST" duration-ms="1649" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="download()[pri:0, instance:tests.UploadDownloadTest@3c419631]" started-at="2026-12-19T18:13:57 IST" name="download" description="DQA-UD-002 Download and decode JPEG" finished-at="2026-12-19T18:14:01 IST" duration-ms="3231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- download -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.UploadDownloadTest@3c419631]" started-at="2026-12-19T18:14:01 IST" name="close" finished-at="2026-12-19T18:14:02 IST" duration-ms="835" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- tests.UploadDownloadTest -->
+    </test> <!-- DemoQA -->
+  </suite> <!-- Recruit CRM Assignment A -->
+</testng-results>
