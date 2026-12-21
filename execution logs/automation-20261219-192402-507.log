@@ -1,0 +1,11 @@
+2026-12-19 19:24:02,539 INFO Starting chrome headless=false adBlock=true
+2026-12-19 19:24:04,375 INFO Open /automation-practice-form
+2026-12-19 19:24:06,082 INFO DQA-PF-001 Mandatory registration
+2026-12-19 19:24:06,083 INFO chrome 159.0.8154.59
+2026-12-19 19:24:06,088 INFO Fill By.id: firstName
+2026-12-19 19:24:06,202 INFO Fill By.id: lastName
+2026-12-19 19:24:06,300 INFO Click By.xpath: //label[normalize-space()='Male']
+2026-12-19 19:24:06,408 INFO Fill By.id: userNumber
+2026-12-19 19:24:06,557 INFO Click By.id: submit
+2026-12-19 19:24:07,060 INFO Screenshot saved: DQA-PF-001_chrome_PASS
+2026-12-19 19:24:07,061 INFO PASS mandatory

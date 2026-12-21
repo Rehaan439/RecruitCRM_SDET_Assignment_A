@@ -1,0 +1,20 @@
+2026-12-19 19:00:30,443 INFO Starting chrome headless=false adBlock=true
+2026-12-19 19:00:32,759 INFO DQA-BT-001 Verify all three clicks
+2026-12-19 19:00:32,761 INFO chrome 159.0.8154.59
+2026-12-19 19:00:32,770 INFO Open /buttons
+2026-12-19 19:00:34,521 INFO Double-click the button
+2026-12-19 19:00:35,880 INFO Right-click the button
+2026-12-19 19:00:36,628 INFO Click By.xpath: //button[text()='Click Me']
+2026-12-19 19:00:36,899 INFO Screenshot saved: DQA-BT-001_chrome_PASS
+2026-12-19 19:00:36,900 INFO PASS clicks
+2026-12-19 19:00:37,394 INFO Starting chrome headless=false adBlock=true
+2026-12-19 19:00:38,758 INFO Open /automation-practice-form
+2026-12-19 19:00:41,061 INFO DQA-PF-001 Mandatory registration
+2026-12-19 19:00:41,061 INFO chrome 159.0.8154.59
+2026-12-19 19:00:41,063 INFO Fill By.id: firstName
+2026-12-19 19:00:41,189 INFO Fill By.id: lastName
+2026-12-19 19:00:41,280 INFO Click By.xpath: //label[normalize-space()='Male']
+2026-12-19 19:00:41,414 INFO Fill By.id: userNumber
+2026-12-19 19:00:41,488 INFO Click By.id: submit
+2026-12-19 19:00:41,913 INFO Screenshot saved: DQA-PF-001_chrome_PASS
+2026-12-19 19:00:41,914 INFO PASS mandatory

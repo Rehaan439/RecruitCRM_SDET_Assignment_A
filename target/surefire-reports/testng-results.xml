@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-19T19:27:44 IST" name="Recruit CRM Assignment A" finished-at="2026-12-19T19:28:13 IST" duration-ms="29690">
+    <groups>
+      <group name="negative">
+        <method signature="PracticeFormTest.email()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="email" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.empty()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="empty" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.mobile()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="mobile" class="tests.PracticeFormTest"/>
+      </group> <!-- negative -->
+      <group name="buttons">
+        <method signature="ButtonsTest.clicks()[pri:0, instance:tests.ButtonsTest@1184ab05]" name="clicks" class="tests.ButtonsTest"/>
+      </group> <!-- buttons -->
+      <group name="uploadDownload">
+        <method signature="PracticeFormTest.upload()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="upload" class="tests.PracticeFormTest"/>
+        <method signature="UploadDownloadTest.download()[pri:0, instance:tests.UploadDownloadTest@3c419631]" name="download" class="tests.UploadDownloadTest"/>
+      </group> <!-- uploadDownload -->
+      <group name="regression">
+        <method signature="ButtonsTest.clicks()[pri:0, instance:tests.ButtonsTest@1184ab05]" name="clicks" class="tests.ButtonsTest"/>
+        <method signature="PracticeFormTest.city()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="city" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.complete()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="complete" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.email()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="email" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.empty()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="empty" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.hobbies()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="hobbies" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.mandatory()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="mandatory" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.mobile()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="mobile" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.subjects()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="subjects" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.upload()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="upload" class="tests.PracticeFormTest"/>
+        <method signature="SelectMenuTest.cars()[pri:0, instance:tests.SelectMenuTest@4a22f9e2]" name="cars" class="tests.SelectMenuTest"/>
+        <method signature="UploadDownloadTest.download()[pri:0, instance:tests.UploadDownloadTest@3c419631]" name="download" class="tests.UploadDownloadTest"/>
+        <method signature="WebTablesTest.add()[pri:0, instance:tests.WebTablesTest@418e7838]" name="add" class="tests.WebTablesTest"/>
+        <method signature="WebTablesTest.delete()[pri:0, instance:tests.WebTablesTest@418e7838]" name="delete" class="tests.WebTablesTest"/>
+        <method signature="WebTablesTest.edit()[pri:0, instance:tests.WebTablesTest@418e7838]" name="edit" class="tests.WebTablesTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="ButtonsTest.clicks()[pri:0, instance:tests.ButtonsTest@1184ab05]" name="clicks" class="tests.ButtonsTest"/>
+        <method signature="PracticeFormTest.mandatory()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="mandatory" class="tests.PracticeFormTest"/>
+        <method signature="WebTablesTest.add()[pri:0, instance:tests.WebTablesTest@418e7838]" name="add" class="tests.WebTablesTest"/>
+      </group> <!-- smoke -->
+      <group name="webtables">
+        <method signature="WebTablesTest.add()[pri:0, instance:tests.WebTablesTest@418e7838]" name="add" class="tests.WebTablesTest"/>
+        <method signature="WebTablesTest.delete()[pri:0, instance:tests.WebTablesTest@418e7838]" name="delete" class="tests.WebTablesTest"/>
+        <method signature="WebTablesTest.edit()[pri:0, instance:tests.WebTablesTest@418e7838]" name="edit" class="tests.WebTablesTest"/>
+      </group> <!-- webtables -->
+      <group name="selectmenu">
+        <method signature="SelectMenuTest.cars()[pri:0, instance:tests.SelectMenuTest@4a22f9e2]" name="cars" class="tests.SelectMenuTest"/>
+      </group> <!-- selectmenu -->
+      <group name="practiceform">
+        <method signature="PracticeFormTest.city()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="city" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.complete()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="complete" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.email()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="email" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.empty()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="empty" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.hobbies()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="hobbies" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.mandatory()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="mandatory" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.mobile()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="mobile" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.subjects()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="subjects" class="tests.PracticeFormTest"/>
+        <method signature="PracticeFormTest.upload()[pri:0, instance:tests.PracticeFormTest@6af93788]" name="upload" class="tests.PracticeFormTest"/>
+      </group> <!-- practiceform -->
+    </groups>
+    <test started-at="2026-12-19T19:27:44 IST" name="DemoQA" finished-at="2026-12-19T19:28:13 IST" duration-ms="29690">
+      <class name="tests.ButtonsTest">
+        <test-method is-config="true" signature="initialize()[pri:0, instance:tests.ButtonsTest@1184ab05]" started-at="2026-12-19T19:27:43 IST" name="initialize" finished-at="2026-12-19T19:27:44 IST" duration-ms="277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialize -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.ButtonsTest@1184ab05]" started-at="2026-12-19T19:27:44 IST" name="setup" finished-at="2026-12-19T19:28:08 IST" duration-ms="24657" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="clicks()[pri:0, instance:tests.ButtonsTest@1184ab05]" started-at="2026-12-19T19:28:08 IST" name="clicks" description="DQA-BT-001 Verify all three clicks" finished-at="2026-12-19T19:28:12 IST" duration-ms="3870" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clicks -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.ButtonsTest@1184ab05]" started-at="2026-12-19T19:28:12 IST" name="close" finished-at="2026-12-19T19:28:13 IST" duration-ms="940" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:tests.ButtonsTest@1184ab05]" started-at="2026-12-19T19:28:13 IST" name="finish" finished-at="2026-12-19T19:28:14 IST" duration-ms="306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+      </class> <!-- tests.ButtonsTest -->
+    </test> <!-- DemoQA -->
+  </suite> <!-- Recruit CRM Assignment A -->
+</testng-results>
